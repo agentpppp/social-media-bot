@@ -50,7 +50,7 @@ module.exports = {
         token: process.env.ACME_FB_TOKEN,
       },
     },
-    'Beta Inc': {
+    'srtygfdfgtrfvr': {
       instagram: {
         accountId: process.env.BETA_IG_ACCOUNT_ID,
         token: process.env.BETA_IG_TOKEN,

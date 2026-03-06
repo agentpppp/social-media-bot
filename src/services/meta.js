@@ -60,14 +60,14 @@ class MetaService {
     try {
       // Step 1: Create container
       console.log('📸 Creating Instagram image container...');
-      
+      const captionString = typeof caption === 'string' ? caption : "";
       const containerResponse = await axios.post(
         `${this.baseUrl}/${accountId}/media`,
         null,
         {
           params: {
             image_url: imageUrl,
-            caption: caption,
+            caption: captionString,
             access_token: token,
           },
         }
